@@ -1,6 +1,6 @@
 {
-  "version": "1.0.115",
-  "url": "https://github.com/pm-studios/oz_avatar_studio-releases/releases/tag/v1.0.115",
-  "notes": "Cameras 패널에 모바일 '저장 뒤 전신 보기' 탭 추가(저장 직후 화면의 카메라를 따로 조절), 파티클 안내 문구에 파츠 표시 이름",
-  "publishedAt": "2026-11-27T07:32:54.732Z"
+  "version": "1.0.116",
+  "url": "https://github.com/pm-studios/oz_avatar_studio-releases/releases/tag/v1.0.116",
+  "notes": "어두운 피부에 검은 페인트를 입히면 문양 끝에 흰 점이 보이던 문제 수정(새 버전을 켜면 페인트·흉터·점·메이크업이 한 번 자동으로 다시 변환됩니다)",
+  "publishedAt": "2026-11-30T05:58:17.554Z"
 }
