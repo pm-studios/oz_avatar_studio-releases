@@ -1,6 +1,6 @@
 {
-  "version": "1.0.117",
-  "url": "https://github.com/pm-studios/oz_avatar_studio-releases/releases/tag/v1.0.117",
-  "notes": "고정한 Inspector 탭마다 자기 텍스처 셋팅 창이 따로 뜸, 같은 파츠를 두 탭에 띄우면 텍스처 크기·압축 변경이 양쪽에 같이 반영됨, 텍스처 크기·압축을 바꿀 때 다른 아바타에 그 파츠가 입혀지던 문제 수정, 트리 모자 노란 전구가 안 켜지던 문제 수정",
-  "publishedAt": "2026-11-30T06:57:08.836Z"
+  "version": "1.0.118",
+  "url": "https://github.com/pm-studios/oz_avatar_studio-releases/releases/tag/v1.0.118",
+  "notes": "헤어 물리를 켜면 일부 헤어(H_005·009·012·016·028)의 한쪽 머리카락이 머리를 안 따라가 꼬이던 문제 수정, 헤어 물리 숫자 칸에 숫자를 직접 입력할 수 있음, 머티리얼 Normal 강도가 다시 불러와도 유지됨",
+  "publishedAt": "2026-12-01T04:33:40.313Z"
 }
