@@ -1,6 +1,6 @@
 {
-  "version": "1.0.121",
-  "url": "https://github.com/pm-studios/oz_avatar_studio-releases/releases/tag/v1.0.121",
-  "notes": "헤어 물리 프리셋 수치를 고치고 새 프리셋으로 추가·덮어쓰기·이름 바꾸기·지우기 가능(Hair Physics 묶음 줄의 프리셋 저장… 버튼, 실행 취소 가능), 자동 적용이 머리 길이에 맞춰 짧은·중간·긴 머리 수치를 비율로 섞음, 웹 배포 때 파츠 아이콘을 화질 그대로 더 작은 파일(WebP)로 함께 올림",
-  "publishedAt": "2026-12-03T04:40:15.353Z"
+  "version": "1.0.122",
+  "url": "https://github.com/pm-studios/oz_avatar_studio-releases/releases/tag/v1.0.122",
+  "notes": "아이콘 촬영 창의 셋팅·저장 버튼을 미리보기 아래(왼쪽)로 옮김, 셋팅 목록을 이름순으로 정렬",
+  "publishedAt": "2026-12-03T05:43:50.037Z"
 }
