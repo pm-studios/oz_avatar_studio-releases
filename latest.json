@@ -1,6 +1,6 @@
 {
-  "version": "1.0.124",
-  "url": "https://github.com/pm-studios/oz_avatar_studio-releases/releases/tag/v1.0.124",
-  "notes": "Environment 의 Rim Light 에도 Rotation 칸 추가, Lighting 에 '조명 표시' 추가(씬 화면에 Main·Rim·Rim 2 조명의 방향이 보임), 조명 표시를 클릭하면 이동·회전 기즈모로 조명 방향을 돌릴 수 있음",
-  "publishedAt": "2026-12-07T04:55:53.856Z"
+  "version": "1.0.125",
+  "url": "https://github.com/pm-studios/oz_avatar_studio-releases/releases/tag/v1.0.125",
+  "notes": "조명 Rotation 숫자가 잘리지 않게 칸을 넓힘, Environment 의 Lighting 에서 Main·Rim·Ambient 등 묶음 사이에 구분선과 조명 색 점 추가, 씬 화면 조명 표시의 가운데 점이 실제 조명 색으로 보임",
+  "publishedAt": "2026-12-07T05:12:52.842Z"
 }
