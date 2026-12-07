@@ -1,6 +1,6 @@
 {
-  "version": "1.0.123",
-  "url": "https://github.com/pm-studios/oz_avatar_studio-releases/releases/tag/v1.0.123",
-  "notes": "아이콘 촬영 창 크기를 모서리로 조절할 수 있고 가로 스크롤이 없어짐, 눈·눈썹·입도 마지막에 쓴 셋팅으로 열림, 눈 아이콘이 깜빡이는 순간에 감긴 눈으로 찍히던 문제 수정, 카메라 거리를 20까지, 웹 배포 파일에 파츠 이름(name)을 함께 내보냄",
-  "publishedAt": "2026-12-07T00:19:32.314Z"
+  "version": "1.0.124",
+  "url": "https://github.com/pm-studios/oz_avatar_studio-releases/releases/tag/v1.0.124",
+  "notes": "Environment 의 Rim Light 에도 Rotation 칸 추가, Lighting 에 '조명 표시' 추가(씬 화면에 Main·Rim·Rim 2 조명의 방향이 보임), 조명 표시를 클릭하면 이동·회전 기즈모로 조명 방향을 돌릴 수 있음",
+  "publishedAt": "2026-12-07T04:55:53.856Z"
 }
