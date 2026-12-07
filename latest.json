@@ -1,6 +1,6 @@
 {
-  "version": "1.0.122",
-  "url": "https://github.com/pm-studios/oz_avatar_studio-releases/releases/tag/v1.0.122",
-  "notes": "아이콘 촬영 창의 셋팅·저장 버튼을 미리보기 아래(왼쪽)로 옮김, 셋팅 목록을 이름순으로 정렬",
-  "publishedAt": "2026-12-03T05:43:50.037Z"
+  "version": "1.0.123",
+  "url": "https://github.com/pm-studios/oz_avatar_studio-releases/releases/tag/v1.0.123",
+  "notes": "아이콘 촬영 창 크기를 모서리로 조절할 수 있고 가로 스크롤이 없어짐, 눈·눈썹·입도 마지막에 쓴 셋팅으로 열림, 눈 아이콘이 깜빡이는 순간에 감긴 눈으로 찍히던 문제 수정, 카메라 거리를 20까지, 웹 배포 파일에 파츠 이름(name)을 함께 내보냄",
+  "publishedAt": "2026-12-07T00:19:32.314Z"
 }
