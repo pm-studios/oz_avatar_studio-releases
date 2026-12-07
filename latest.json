@@ -1,6 +1,6 @@
 {
-  "version": "1.0.125",
-  "url": "https://github.com/pm-studios/oz_avatar_studio-releases/releases/tag/v1.0.125",
-  "notes": "조명 Rotation 숫자가 잘리지 않게 칸을 넓힘, Environment 의 Lighting 에서 Main·Rim·Ambient 등 묶음 사이에 구분선과 조명 색 점 추가, 씬 화면 조명 표시의 가운데 점이 실제 조명 색으로 보임",
-  "publishedAt": "2026-12-07T05:12:52.842Z"
+  "version": "1.0.126",
+  "url": "https://github.com/pm-studios/oz_avatar_studio-releases/releases/tag/v1.0.126",
+  "notes": "단축키 관리자에 '아이콘 촬영 (선택한 파츠)' 추가(파츠를 고르고 누르면 촬영 창이 바로 열림), 하단 줄에만 보이던 경고·안내 문구가 화면 오른쪽 위 팝업으로도 뜸, 헤어 물리 수치를 저장하고 Studio 를 다시 켜면 저장한 수치와 다르게 움직이던 문제 수정, 뾰족한 머리카락 끝에 밝은 띠와 어두운 끝이 보이던 문제 수정",
+  "publishedAt": "2026-12-07T23:31:07.798Z"
 }
