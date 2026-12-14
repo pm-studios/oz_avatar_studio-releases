@@ -1,6 +1,6 @@
 {
-  "version": "1.0.127",
-  "url": "https://github.com/pm-studios/oz_avatar_studio-releases/releases/tag/v1.0.127",
-  "notes": "타블렛(펜) 대응: 펜으로 누르고 있을 때 오른쪽 클릭이 같이 먹던 문제와 펜으로 끌 때 중간에 멈추던 문제 수정",
-  "publishedAt": "2026-12-14T12:03:59.275Z"
+  "version": "1.0.128",
+  "url": "https://github.com/pm-studios/oz_avatar_studio-releases/releases/tag/v1.0.128",
+  "notes": "새 파츠 '텍스처도 복사'에서 베이스맵 이름 뒤에 _baseColor 가 붙던 것을 빼고, 원래 텍스처 이름 꼬리(_Spe·_MaskTint·_Normal)를 그대로 살림",
+  "publishedAt": "2026-12-14T23:38:50.429Z"
 }
