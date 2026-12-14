@@ -1,6 +1,6 @@
 {
   "version": "1.0.127",
   "url": "https://github.com/pm-studios/oz_avatar_studio-releases/releases/tag/v1.0.127",
-  "notes": "test(hair): 프리셋 gravity 가 같아진 수치(아티스트 e3628fc8b)에서 경계 테스트가 0<0 으로 실패 — 같거나 작으면 통과",
-  "publishedAt": "2026-12-14T11:31:15.439Z"
+  "notes": "타블렛(펜) 대응: 펜으로 누르고 있을 때 오른쪽 클릭이 같이 먹던 문제와 펜으로 끌 때 중간에 멈추던 문제 수정",
+  "publishedAt": "2026-12-14T12:03:59.275Z"
 }
