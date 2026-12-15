@@ -1,6 +1,6 @@
 {
-  "version": "1.0.128",
-  "url": "https://github.com/pm-studios/oz_avatar_studio-releases/releases/tag/v1.0.128",
-  "notes": "새 파츠 '텍스처도 복사'에서 베이스맵 이름 뒤에 _baseColor 가 붙던 것을 빼고, 원래 텍스처 이름 꼬리(_Spe·_MaskTint·_Normal)를 그대로 살림",
-  "publishedAt": "2026-12-14T23:38:50.429Z"
+  "version": "1.0.129",
+  "url": "https://github.com/pm-studios/oz_avatar_studio-releases/releases/tag/v1.0.129",
+  "notes": "머티리얼을 복제하거나 이름을 바꿀 때 새 이름이 머티리얼 안쪽 이름에 제대로 들어가게 고침 (원본 이름이 남아 다른 파츠와 섞이던 문제)",
+  "publishedAt": "2026-12-15T00:16:41.953Z"
 }
